@@ -3,8 +3,8 @@ class Kitden < Formula
 
   desc "See what Claude Code, Codex and Cursor load, and which skills got cut"
   homepage "https://github.com/KonstantinStarovoytov/kitden"
-  url "https://files.pythonhosted.org/packages/02/29/100dc9e53f3c2598a0b8cad90e92234dd443f34c9de9c3c58fe555749dc5/kitden-2.0.0.tar.gz"
-  sha256 "0e0acbb38bdbf2143d486e8dd3681e82d708b929c930bcf6ed4e28bd989ad234"
+  url "https://files.pythonhosted.org/packages/b9/82/2edb494e99371cbc1bc03a0d4b1dddd6e1e1519f2c239e7a0d12db4a1c44/kitden-2.1.1.tar.gz"
+  sha256 "47a690e41631187bbeb36baddea1f910128136c57cf0388106d136559e73cd0b"
   license "Apache-2.0"
 
   bottle do
