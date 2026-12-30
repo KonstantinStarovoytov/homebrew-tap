@@ -8,9 +8,9 @@ class Kitden < Formula
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/KonstantinStarovoytov/homebrew-tap/releases/download/kitden-2.1.1"
-    sha256 cellar: :any, arm64_tahoe:  "b897a7ec8ce20d2b7d782edd212be66821b7014394d50dec2ae177f9ce969715"
-    sha256 cellar: :any, x86_64_linux: "3483d89be0b150ec87b8d661db43c7551b6015595abc6c30ff65f24c93308243"
+    root_url "https://github.com/KonstantinStarovoytov/homebrew-tap/releases/download/kitden-2.2.0"
+    sha256 cellar: :any, arm64_tahoe:  "c06b8024f650471cf83bcb290c4419a5e8fad2839672d3c079fd72547b7e284f"
+    sha256 cellar: :any, x86_64_linux: "30ac09287a473b5b3fb5ff85bcccfd0aa81e9ef5a4d2ee658ae1dec74f5d3c65"
   end
 
   depends_on "pkgconf" => :build
